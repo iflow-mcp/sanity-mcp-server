@@ -1,5 +1,5 @@
 {
-  "name": "@sanity/mcp-server",
+  "name": "@iflow-mcp/sanity-mcp-server",
   "version": "0.12.1",
   "repository": {
     "type": "git",
